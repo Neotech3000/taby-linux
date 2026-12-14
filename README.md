@@ -85,8 +85,7 @@ and build artifacts are intentionally not included in this repository.
 
 The current Yutaro overlay/bar widget source is in `omarchy-plugin/`.
 It uses the same local backend and has passed `omarchy plugin validate`, but is
-not installed or enabled by default. See
-`docs/YUTARO_OMARCHY_PLAN.md` before helping Cursor extend it.
+not installed or enabled by default.
 
 ## License and project status
 
